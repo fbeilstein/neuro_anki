@@ -571,7 +571,7 @@ id,JP,JP_reading,EN,part_of_speech,EN_sentence,JP_sentence,media,JP_sentence_med
 570,感じる,かんじる,"to feel, to sense",verb,I feel a pain in my knee.,膝[ひざ]に 痛[いた]みを<b>感[かん]じます</b>。,570V.opus,570S.opus,0.0
 571,生きる,いきる,to live (one's life),verb,They're all doing the best they can to live their life.,皆[みな] 一生懸命[いっしょうけんめい]<b> 生[い]きて</b>いる。,571V.opus,571S.opus,2.0
 572,動かす,うごかす,to move (something),verb,I moved the furniture in the room.,部屋[へや]の 家具[かぐ]を<b> 動[うご]かしました</b>。,572V.opus,572S.opus,3.0
-573,壊れる,こわれる,"break, break down",verb,The company computer broke down.,会社[かいしゃ]のパソコンが<b> 壊[こわ]れた</b>。,573V.opus,573S.opus,3.0
+573,壊れる,こわれる,"to break, to break down",verb,The company computer broke down.,会社[かいしゃ]のパソコンが<b> 壊[こわ]れた</b>。,573V.opus,573S.opus,3.0
 574,復習,ふくしゅう,review,verbal noun,Did you review yesterday's lesson?,昨日[きのう]の<b> 復習[ふくしゅう]</b>をしましたか。,574V.opus,574S.opus,0.0
 575,眉,まゆ,eyebrow,noun,He has thick eyebrows.,彼[かれ]は<b> 眉[まゆ]</b>が 濃[こ]いね。,575V.opus,575S.opus,1.0
 576,客,きゃく,"visitor, customer (without お)",noun,That shop has a lot of young customers.,その 店[みせ]は 若[わか]い<b> 客[きゃく]</b>が 多[おお]いです。,576V.opus,576S.opus,0.0
@@ -651,7 +651,7 @@ id,JP,JP_reading,EN,part_of_speech,EN_sentence,JP_sentence,media,JP_sentence_med
 650,届く,とどく,"reach, be received",verb,I got a letter from my father yesterday.,昨日[きのう]、 父[ちち]から 手紙[てがみ]が<b> 届[とど]いた</b>。,650V.opus,650S.opus,2.0
 651,なぜ,なぜ,why (formal),interrogative,Why didn't you come?,<b>なぜ</b> 来[こ]なかったの？,651V.opus,651S.opus,1.0
 652,並ぶ,ならぶ,"line up, be parallel",verb,Please line up here.,ここに<b> 並[なら]んで</b>ください。,652V.opus,652S.opus,0.0
-653,運ぶ,はこぶ,"carry, transport",verb,Please carry the chair to the second floor.,いすを２ 階[かい]に<b> 運[はこ]んで</b>ください。,653V.opus,653S.opus,0.0
+653,運ぶ,はこぶ,"to carry, to transport",verb,Please carry the chair to the second floor.,いすを２ 階[かい]に<b> 運[はこ]んで</b>ください。,653V.opus,653S.opus,0.0
 654,直す,なおす,"to repair, to fix",verb,I mended it.,私[わたし]がそれを<b> 直[なお]しました</b>。,654V.opus,654S.opus,2.0
 655,反対,はんたい,"oppose, object",verbal noun,I'm against it.,私[わたし]は<b> 反対[はんたい]</b>です。,655V.opus,655S.opus,0.0
 656,場合,ばあい,"situation, case",noun,Please ask me if you don't understand.,分[わ]からない<b> 場合[ばあい]</b>は 私[わたし]に 聞[き]いてください。,656V.opus,656S.opus,0.0
@@ -852,7 +852,7 @@ id,JP,JP_reading,EN,part_of_speech,EN_sentence,JP_sentence,media,JP_sentence_med
 851,数学,すうがく,mathematics,noun,My big brother's a math teacher.,兄[あに]は<b> 数学[すうがく]</b>の 先生[せんせい]です。,851V.opus,851S.opus,0.0
 852,数字,すうじ,"number (numeral, written digit). The symbol ""3"", ""8""",noun,I'm not good with numbers.,<b> 数字[すうじ]</b>は 苦手[にがて]です。,852V.opus,852S.opus,0.0
 853,音楽,おんがく,"music (kanji). Standard word for music, used in all contexts.",noun,I like to listen to music.,私[わたし]は<b> 音楽[おんがく]</b>を 聞[き]くのが 好[す]きだ。,853V.opus,853S.opus,1.0
-854,食事,しょくじ,meal,verbal noun,I'm eating with my boss today.,今日[きょう]は 上司[じょうし]と<b> 食事[しょくじ]</b>をする。,854V.opus,854S.opus,0.0
+854,食事,しょくじ,meal (the act of eating a meal),verbal noun,I'm eating with my boss today.,今日[きょう]は 上司[じょうし]と<b> 食事[しょくじ]</b>をする。,854V.opus,854S.opus,0.0
 855,壁,かべ,"wall, partition",noun,There's a painting on the wall.,<b> 壁[かべ]</b>に 絵[え]が 掛[か]かっている。,855V.opus,855S.opus,0.0
 856,信じる,しんじる,"to believe, to trust",verb,He believes in Jesus Christ.,彼[かれ]はキリストを<b> 信[しん]じて</b>いる。,856V.opus,856S.opus,3.0
 857,育てる,そだてる,"bring up, raise",verb,She raised three children.,彼女[かのじょ]は 三[さん] 人[にん]の 子[こ]を<b> 育[そだ]てました</b>。,857V.opus,857S.opus,3.0
@@ -877,7 +877,7 @@ id,JP,JP_reading,EN,part_of_speech,EN_sentence,JP_sentence,media,JP_sentence_med
 876,兄弟,きょうだい,sibling,noun,He is one of the three siblings.,彼[かれ]は３ 人[にん]<b> 兄弟[きょうだい]</b>です。,876V.opus,876S.opus,1.0
 877,長男,ちょうなん,eldest son,noun,His oldest son is eight years old.,彼[かれ]の<b> 長男[ちょうなん]</b>は８ 才[さい]です。,877V.opus,877S.opus,1.0
 878,高さ,たかさ,height,noun,"The height of Mt. Fuji is 3,776m.",富士山[ふじさん]の<b> 高[たか]さ</b>は３，７７６メートルです。,878V.opus,878S.opus,1.0
-879,用,よう,things to do,noun,Do you need me for something?,私[わたし]に 何[なに]か<b> 用[よう]</b>ですか。,879V.opus,879S.opus,1.0
+879,用,よう,things to do (broad something to do),noun,Do you need me for something?,私[わたし]に 何[なに]か<b> 用[よう]</b>ですか。,879V.opus,879S.opus,1.0
 880,時代,じだい,"age, era",noun,We're living in the age of convenience and speed.,今[いま]は 便利[べんり]さとスピードの<b> 時代[じだい]</b>だ。,880V.opus,880S.opus,0.0
 881,位置,いち,"position, location",verbal noun,My town is located north of Tokyo.,私[わたし]の 町[まち]は 東京[とうきょう]の 北[きた]に<b> 位置[いち]</b>します。,881V.opus,881S.opus,1.0
 882,季節,きせつ,season,noun,My favorite season is spring.,私[わたし]の 一番[いちばん] 好[す]きな<b> 季節[きせつ]</b>は 春[はる]です。,882V.opus,882S.opus,2.0
@@ -936,7 +936,7 @@ id,JP,JP_reading,EN,part_of_speech,EN_sentence,JP_sentence,media,JP_sentence_med
 935,ビデオ,びでお,video,noun,I recorded that program on video.,私[わたし]はその 番組[ばんぐみ]を<b>ビデオ</b>に 撮[と]った。,935V.opus,935S.opus,1.0
 936,増やす,ふやす,"increase, add",verb,That town is increasing its greenery.,あの 町[まち]は 緑[みどり]を<b> 増[ふ]やして</b>います。,936V.opus,936S.opus,2.0
 937,振る,ふる,"to wave, to shake",verb,The dog is wagging its tail.,犬[いぬ]がしっぽを<b> 振[ふ]って</b>いる。,937V.opus,937S.opus,0.0
-938,迎える,むかえる,"welcome, greet",verb,My big sister is coming to pick me up at the airport.,姉[あね]が 空港[くうこう]まで<b> 迎[むか]えに</b> 来[き]てくれます。,938V.opus,938S.opus,0.0
+938,迎える,むかえる,"to welcome, to greet",verb,My big sister is coming to pick me up at the airport.,姉[あね]が 空港[くうこう]まで<b> 迎[むか]えに</b> 来[き]てくれます。,938V.opus,938S.opus,0.0
 939,無理,むり,"unreasonable, impossible, overdoing",adjectival noun,It's impossible for me to get home by five o'clock.,５ 時[じ]までに 家[いえ]に 帰[かえ]るのは<b> 無理[むり]</b>です。,939V.opus,939S.opus,1.0
 940,珍しい,めずらしい,"rare, scarce",adjective,I ate some unusual fruit yesterday.,昨日[きのう]<b> 珍[めずら]しい</b> 果物[くだもの]を 食[た]べました。,940V.opus,940S.opus,4.0
 941,有名,ゆうめい,famous,adjectival noun,He's a famous singer.,彼[かれ]は<b> 有名[ゆうめい]</b>な 歌手[かしゅ]です。,941V.opus,941S.opus,0.0
@@ -998,7 +998,7 @@ id,JP,JP_reading,EN,part_of_speech,EN_sentence,JP_sentence,media,JP_sentence_med
 997,踊る,おどる,to dance,verb,She likes to dance at a club.,彼女[かのじょ]はクラブで<b> 踊[おど]る</b>のが 好[す]きです。,997V.opus,997S.opus,0.0
 998,長さ,ながさ,length,noun,The length of this cable is one meter.,このケーブルの<b> 長[なが]さ</b>は１メートルです。,998V.opus,998S.opus,1.0
 999,厚さ,あつさ,thickness,noun,I measured the thickness of the board.,私[わたし]は 板[いた]の<b> 厚[あつ]さ</b>を 測[はか]った。,999V.opus,999S.opus,0.0
-1000,秘密,ひみつ,"secret, privacy",adjectival noun,This is a secret.,これは<b> 秘密[ひみつ]</b>です。,1000V.opus,1000S.opus,0.0
+1000,秘密,ひみつ,"secret, privacy (official, national, or serious secret)",adjectival noun,This is a secret.,これは<b> 秘密[ひみつ]</b>です。,1000V.opus,1000S.opus,0.0
 1001,凄い,すごい,"great, incredible (extreme magnitude, + or -)",adjective,It began raining cats and dogs.,<b> 凄[すご]い</b> 雨[あめ]になった。,1001V.opus,1001S.opus,2.0
 1002,親切,しんせつ,"kind, kindhearted",adjectival noun,Thank you for being so kind to me.,<b> 親切[しんせつ]</b>にしてくださってどうもありがとうございます。,1002V.opus,1002S.opus,1.0
 1003,絶対,ぜったい,"absolutely, never (noun form)",noun,I can never ever do such a thing.,そんなことは<b> 絶対[ぜったい]</b>できないよ。,1003V.opus,1003S.opus,0.0
@@ -1076,14 +1076,14 @@ id,JP,JP_reading,EN,part_of_speech,EN_sentence,JP_sentence,media,JP_sentence_med
 1075,交通事故,こうつうじこ,traffic accident,noun,He caused a traffic accident.,彼[かれ]は<b> 交通[こうつう] 事故[じこ]</b>を 起[お]こした。,1075V.opus,1075S.opus,5.0
 1076,遭う,あう,"meet, encounter, get caught in",verb,He had a traffic accident.,彼[かれ]は 交通[こうつう] 事故[じこ]に<b> 遭[あ]った</b>。,1076V.opus,1076S.opus,1.0
 1077,招待,しょうたい,invitation,verbal noun,I invited my high school teacher to the wedding.,高校[こうこう]のときの 先生[せんせい]を 結婚式[けっこんしき]に<b> 招待[しょうたい]</b>した。,1077V.opus,1077S.opus,1.0
-1078,咲く,さく,"bloom, blossom",verb,Cherry blossoms have bloomed.,桜[さくら]の 花[はな]が<b> 咲[さ]きました</b>。,1078V.opus,1078S.opus,0.0
+1078,咲く,さく,"to bloom, to blossom",verb,Cherry blossoms have bloomed.,桜[さくら]の 花[はな]が<b> 咲[さ]きました</b>。,1078V.opus,1078S.opus,0.0
 1079,二十歳,はたち,20 years old,noun,My little sister will be 20 next year.,妹[いもうと]は 来年[らいねん]、<b> 二十歳[はたち]</b>になります。,1079V.opus,1079S.opus,1.0
 1080,銀,ぎん,silver,noun,He got the silver medal.,彼[かれ]は<b> 銀[ぎん]</b>メダルを 取[と]った。,1080V.opus,1080S.opus,1.0
 1081,内側,うちがわ,"inside, interior",noun,Please step back behind the white line.,白線[はくせん]の<b> 内側[うちがわ]</b>に 下[さ]がってください。,1081V.opus,1081S.opus,0.0
 1082,池,いけ,pond,noun,There are carp in the pond.,<b> 池[いけ]</b>に 鯉[こい]がいます。,1082V.opus,1082S.opus,2.0
 1083,石,いし,"stone, small rock",noun,I tripped on a stone.,私[わたし]は<b> 石[いし]</b>につまずいた。,1083V.opus,1083S.opus,2.0
 1084,愛,あい,"(deep) love. Abstract or emotional — deeper than ""like"". Often used in literature, songs, etc.",verbal noun,She wrote the letter with love.,彼女[かのじょ]は<b> 愛[あい]</b>をこめて 手紙[てがみ]を 書[か]いた。,1084V.opus,1084S.opus,1.0
-1085,課,か,"section, division",noun,Our division is going to have a meeting now.,今[いま]から<b> 課[か]</b>のミーティングがある。,1085V.opus,1085S.opus,1.0
+1085,課,か,"section, division (institutional, organizational, or bureaucratic division)",noun,Our division is going to have a meeting now.,今[いま]から<b> 課[か]</b>のミーティングがある。,1085V.opus,1085S.opus,1.0
 1086,大学院,だいがくいん,graduate school,noun,He's gone on to graduate school.,彼[かれ]は<b> 大学院[だいがくいん]</b>に 進[すす]みました。,1086V.opus,1086S.opus,4.0
 1087,台所,だいどころ,kitchen (kanji),noun,Mother's in the kitchen.,お 母[かあ]さんは<b> 台所[だいどころ]</b>にいます。,1087V.opus,1087S.opus,0.0
 1088,カラー,からー,color (loan word),noun,How much is a color copy?,<b>カラー</b>コピーは 一[いち] 枚[まい]いくらですか。,1088V.opus,1088S.opus,0.0
@@ -1165,7 +1165,7 @@ id,JP,JP_reading,EN,part_of_speech,EN_sentence,JP_sentence,media,JP_sentence_med
 1164,立派,りっぱ,"fine, elegant",adjectival noun,He's a fine man.,彼[かれ]は<b> 立派[りっぱ]</b>な 人[ひと]です。,1164V.opus,1164S.opus,0.0
 1165,練習,れんしゅう,"practice, training. General term for practicing a skill (e.g., sports, instruments).",verbal noun,My daughter is practicing the violin now.,娘[むすめ]は 今[いま]、バイオリンを<b> 練習[れんしゅう]</b>しています。,1165V.opus,1165S.opus,0.0
 1166,割る,わる,"divide, split",verb,I dropped the plate and broke it.,皿[さら]を 落[お]として<b> 割[わ]った</b>。,1166V.opus,1166S.opus,0.0
-1167,部分,ぶぶん,"part, section",noun,There's no problem with this part.,この<b> 部分[ぶぶん]</b>は 問題[もんだい]ないです。,1167V.opus,1167S.opus,1.0
+1167,部分,ぶぶん,"part, section (spatial, physical, or conceptual part)",noun,There's no problem with this part.,この<b> 部分[ぶぶん]</b>は 問題[もんだい]ないです。,1167V.opus,1167S.opus,1.0
 1168,拭く,ふく,"wipe, dry",verb,I wiped myself with a towel.,タオルで 体[からだ]を<b> 拭[ふ]きました</b>。,1168V.opus,1168S.opus,0.0
 1169,招く,まねく,to invite,verb,I invited my parents for a meal.,両親[りょうしん]を 食事[しょくじ]に<b> 招[まね]いた</b>。,1169V.opus,1169S.opus,2.0
 1170,急,きゅう,"urgent, steep",adjectival noun,I went up the steep hill.,<b> 急[きゅう]</b>な 坂道[さかみち]を 上[のぼ]った。,1170V.opus,1170S.opus,0.0
@@ -1234,7 +1234,7 @@ id,JP,JP_reading,EN,part_of_speech,EN_sentence,JP_sentence,media,JP_sentence_med
 1233,おかしい,おかしい,"funny, comical",adjective,His story was funny.,彼[かれ]の 話[はなし]は<b>おかしかった</b>。,1233V.opus,1233S.opus,3.0
 1234,余る,あまる,"remain, be in excess",verb,We have a lot of leftover from dinner.,夕食[ゆうしょく]の 料理[りょうり]がたくさん<b> 余[あま]った</b>。,1234V.opus,1234S.opus,2.0
 1235,コート,こーと,sports court,noun,I played tennis on the new court.,新[あたら]しい<b>コート</b>でテニスをしました。,1235V.opus,1235S.opus,1.0
-1236,正直,しょうじき,"honest, upright",adjectival noun,She's very honest.,彼女[かのじょ]はとても<b> 正直[しょうじき]</b>だ。,1236V.opus,1236S.opus,3.0
+1236,正直,しょうじき,"honest, upright (noun, 2 kanji)",adjectival noun,She's very honest.,彼女[かのじょ]はとても<b> 正直[しょうじき]</b>だ。,1236V.opus,1236S.opus,3.0
 1237,ドラマ,どらま,drama,noun,I like to watch TV dramas.,私[わたし]は<b>ドラマ</b>を 見[み]るのが 好[す]きです。,1237V.opus,1237S.opus,0.0
 1238,ビザ,びざ,visa,noun,I have a student visa.,学生[がくせい]<b>ビザ</b>を 持[も]っています。,1238V.opus,1238S.opus,1.0
 1239,水道,すいどう,tap water,noun,Tap water in Tokyo doesn't taste good.,東京[とうきょう]は<b> 水道[すいどう]</b>の 水[みず]がまずい。,1239V.opus,1239S.opus,0.0
@@ -1244,14 +1244,14 @@ id,JP,JP_reading,EN,part_of_speech,EN_sentence,JP_sentence,media,JP_sentence_med
 1243,握手,あくしゅ,handshake,verbal noun,They shook hands.,彼[かれ]らは<b> 握手[あくしゅ]</b>をした。,1243V.opus,1243S.opus,1.0
 1244,そろそろ,そろそろ,"soon, it's about time, gradually",adverb,It's about time to begin.,<b>そろそろ</b> 始[はじ]めましょうか。,1244V.opus,1244S.opus,1.0
 1245,ぶどう,ぶどう,grapes (hiragana),noun,I like grapes.,私[わたし]は<b>ぶどう</b>が 好[す]きです。,1245V.opus,1245S.opus,0.0
-1246,迷う,まよう,get lost,verb,I'm lost.,道[みち]に<b> 迷[まよ]いました</b>。,1246V.opus,1246S.opus,2.0
-1247,見物,けんぶつ,"sightseeing, visit",verbal noun,We all went sightseeing in Tokyo.,皆[みな]で 東京[とうきょう]<b> 見物[けんぶつ]</b>をした。,1247V.opus,1247S.opus,0.0
+1246,迷う,まよう,to get lost,verb,I'm lost.,道[みち]に<b> 迷[まよ]いました</b>。,1246V.opus,1246S.opus,2.0
+1247,見物,けんぶつ,"the sightseeing, the visit",verbal noun,We all went sightseeing in Tokyo.,皆[みな]で 東京[とうきょう]<b> 見物[けんぶつ]</b>をした。,1247V.opus,1247S.opus,0.0
 1248,知らせる,しらせる,"let know, inform",verb,I informed everyone of the date of the meeting.,皆[みんな]に 会議[かいぎ]の 日[ひ]にちを<b> 知[し]らせた</b>。,1248V.opus,1248S.opus,0.0
 1249,神社,じんじゃ,Shinto shrine,noun,There are many Shinto shrines in Kyoto.,京都[きょうと]には<b> 神社[じんじゃ]</b>がたくさんある。,1249V.opus,1249S.opus,1.0
 1250,注射,ちゅうしゃ,"injection, shot",verbal noun,He doesn't like getting shots very much.,彼[かれ]は<b> 注射[ちゅうしゃ]</b>があまり 好[す]きではありません。,1250V.opus,1250S.opus,0.0
 1251,めったに,めったに,"rarely, seldom",adverb,She rarely gets angry.,彼女[かのじょ]は<b>めったに</b> 怒[おこ]りません。,1251V.opus,1251S.opus,-1.0
 1252,作文,さくぶん,"composition, essay",noun,I wrote an essay in Japanese.,日本語[にほんご]で<b> 作文[さくぶん]</b>を 書[か]きました。,1252V.opus,1252S.opus,0.0
-1253,鳴る,なる,"sound, ring",verb,The phone rang at five o'clock this morning.,今朝[けさ]、５ 時[じ]に 電話[でんわ]が<b> 鳴[な]った</b>。,1253V.opus,1253S.opus,0.0
+1253,鳴る,なる,"to sound, to ring",verb,The phone rang at five o'clock this morning.,今朝[けさ]、５時[じ]に電話[でんわ]が<b>鳴[な]った</b>。,1253V.opus,1253S.opus,0.0
 1254,真面目,まじめ,"serious, earnest.&nbsp;Describes diligent, honest personality.",adjectival noun,He's a serious-minded person.,彼[かれ]は<b> 真面目[まじめ]</b>な 人[ひと]です。,1254V.opus,1254S.opus,0.0
 1255,申し込む,もうしこむ,"apply, sign up",verb,She registered for that workshop.,彼女[かのじょ]はそのセミナーに<b> 申[もう]し 込[こ]んだ</b>。,1255V.opus,1255S.opus,4.0
 1256,冷蔵庫,れいぞうこ,refrigerator,noun,Drinks are in the refrigerator.,飲[の]み 物[もの]は<b> 冷蔵庫[れいぞうこ]</b>にあります。,1256V.opus,1256S.opus,3.0
@@ -1262,13 +1262,13 @@ id,JP,JP_reading,EN,part_of_speech,EN_sentence,JP_sentence,media,JP_sentence_med
 1261,独身,どくしん,"single, unmarried",noun,My big brother's still single.,私[わたし]の 兄[あに]はまだ<b> 独身[どくしん]</b>です。,1261V.opus,1261S.opus,0.0
 1262,苦い,にがい,"bitter (taste, e.g. bitter chocolate or medicine)",adjective,I like bitter coffee.,私[わたし]は<b> 苦[にが]い</b>コーヒーが 好[す]きです。,1262V.opus,1262S.opus,2.0
 1263,バイオリン,ばいおりん,violin,noun,She's learning the violin.,彼女[かのじょ]は<b>バイオリン</b>を 習[なら]っています。,1263V.opus,1263S.opus,0.0
-1264,バッグ,ばっぐ,bag,noun,I have a black bag.,私[わたし]は 黒[くろ]い<b>バッグ</b>を 持[も]っています。,1264V.opus,1264S.opus,1.0
+1264,バッグ,ばっぐ,bag (katakana),noun,I have a black bag.,私[わたし]は 黒[くろ]い<b>バッグ</b>を 持[も]っています。,1264V.opus,1264S.opus,1.0
 1265,今まで,いままで,until now,adverb,Where have you been?,<b> 今[いま]まで</b>どこにいたのですか。,1265V.opus,1265S.opus,-1.0
 1266,切符,きっぷ,ticket (kanji),noun,I bought a ticket to Tokyo.,東京[とうきょう]までの<b> 切符[きっぷ]</b>を 買[か]った。,1266V.opus,1266S.opus,0.0
 1267,ゴム,ごむ,"elastic, rubber",noun,The elastic has gone loose.,<b>ゴム</b>が 伸[の]びてしまった。,1267V.opus,1267S.opus,1.0
 1268,少々,しょうしょう,"a little, a bit",adverb,Please put in a little salt.,塩[しお]を<b> 少々[しょうしょう]</b> 入[い]れてください。,1268V.opus,1268S.opus,1.0
 1269,随分,ずいぶん,"extremely, considerably (subjective surprise)",adverb,You finished really early.,<b> 随分[ずいぶん]</b> 早[はや]く 終[お]わったね。,1269V.opus,1269S.opus,1.0
-1270,引っ張る,ひっぱる,"pull, drag",verb,My daughter tugged on my hand.,娘[むすめ]が 私[わたし]の 手[て]を<b> 引[ひ]っ 張[ぱ]った</b>。,1270V.opus,1270S.opus,3.0
+1270,引っ張る,ひっぱる,"to pull, to drag",verb,My daughter tugged on my hand.,娘[むすめ]が 私[わたし]の 手[て]を<b> 引[ひ]っ 張[ぱ]った</b>。,1270V.opus,1270S.opus,3.0
 1271,焼ける,やける,"burn, cook",verb,The meat is cooked.,肉[にく]が<b> 焼[や]けました</b>。,1271V.opus,1271S.opus,0.0
 1272,鉛筆,えんぴつ,pencil,noun,Can I borrow a pencil?,<b> 鉛筆[えんぴつ]</b>を 貸[か]してください。,1272V.opus,1272S.opus,0.0
 1273,会話,かいわ,conversation,verbal noun,Conversation between parents and children is important.,親子[おやこ]の<b> 会話[かいわ]</b>は 大切[たいせつ]です。,1273V.opus,1273S.opus,0.0
@@ -1288,27 +1288,27 @@ id,JP,JP_reading,EN,part_of_speech,EN_sentence,JP_sentence,media,JP_sentence_med
 1287,カーテン,かーてん,"curtain (katakana) (modern, western-style window curtain)",noun,I opened the curtains in the morning.,朝[あさ]、<b>カーテン</b>を 開[あ]けた。,1287V.opus,1287S.opus,1.0
 1288,火事,かじ,"fire (disaster). A house fire, building burning down",noun,There's a fire. Please call 119.,<b> 火事[かじ]</b>です。１１９ 番[ばん]に 電話[でんわ]してください。,1288V.opus,1288S.opus,1.0
 1289,ナイフ,ないふ,knife,noun,I cut my hand with a knife.,<b>ナイフ</b>で 手[て]を 切[き]った。,1289V.opus,1289S.opus,1.0
-1290,皆さん,みなさん,"everybody, everyone",noun,I have something to say to you all.,<b> 皆[みな]さん</b>にお 話[はなし]があります。,1290V.opus,1290S.opus,2.0
+1290,皆さん,みなさん,"everybody, everyone (honorific)",noun,I have something to say to you all.,<b> 皆[みな]さん</b>にお 話[はなし]があります。,1290V.opus,1290S.opus,2.0
 1291,受ける,うける,"to receive, to accept, to take. General verb — to take a test, receive an email, accept something.",verb,He took an exam to apply for a job.,彼[かれ]は 就職[しゅうしょく] 試験[しけん]を<b> 受[う]けた</b>。,1291V.opus,1291S.opus,2.0
 1292,付く,つく,"stick to, cling to",verb,I have mud on my shoes.,靴[くつ]に 泥[どろ]が<b> 付[つ]いて</b>います。,1292V.opus,1292S.opus,1.0
 1293,私,わたくし,I (formal),noun,I'm from Hokkaido.,<b> 私[わたくし]</b>は 北海道[ほっかいどう]の 出身[しゅっしん]です。,1293V.opus,1293S.opus,0.0
-1294,結構,けっこう,quite,adverb,She looks good in glasses.,彼女[かのじょ]は<b> 結構[けっこう]</b>めがねが 似合[にあ]うね。,1294V.opus,1294S.opus,1.0
+1294,結構,けっこう,"quite, rather, pretty; enough; no thank you",adverb,She looks quite good in glasses.,彼女[かのじょ]は<b> 結構[けっこう]</b>めがねが 似合[にあ]うね。,1294V.opus,1294S.opus,1.0
 1295,悪口,わるくち,"slander, abuse",noun,He never speaks ill of other people.,彼[かれ]は 決[けっ]して 人[ひと]の<b> 悪口[わるくち]</b>を 言[い]わないの。,1295V.opus,1295S.opus,2.0
 1296,広まる,ひろまる,"spread, propagate, disseminate abstract thing (rumor, idea)",verb,The rumor spread quickly.,その 噂[うわさ]はすぐに<b> 広[ひろ]まった</b>よ。,1296V.opus,1296S.opus,3.0
-1297,内緒,ないしょ,"secrecy, privacy",noun,You have to keep this secret from the section chief.,この 話[はなし]は 課長[かちょう]には<b> 内緒[ないしょ]</b>ですよ。,1297V.opus,1297S.opus,0.0
+1297,内緒,ないしょ,"secrecy, privacy (casual, interpersonal secret)",noun,You have to keep this secret from the section chief.,この 話[はなし]は 課長[かちょう]には<b> 内緒[ないしょ]</b>ですよ。,1297V.opus,1297S.opus,0.0
 1298,つぶる,つぶる,close (eyes),verb,Close your eyes.,目[め]を<b>つぶって</b>ください。,1298V.opus,1298S.opus,0.0
-1299,用件,ようけん,"matter, things to be done",noun,I made a note of the matter.,<b> 用件[ようけん]</b>をメモしておきました。,1299V.opus,1299S.opus,3.0
+1299,用件,ようけん,"matter, things to be done (specific matter at hand)",noun,I made a note of the matter.,<b> 用件[ようけん]</b>をメモしておきました。,1299V.opus,1299S.opus,3.0
 1300,ロマンチック,ろまんちっく,romantic,adjective,She's a romantic person.,彼女[かのじょ]は<b>ロマンチック</b>な 人[ひと]です。,1300V.opus,1300S.opus,4.0
 1301,貯金,ちょきん,"savings, deposit",verbal noun,I have enough savings.,<b> 貯金[ちょきん]</b>は 十分[じゅうぶん]にあります。,1301V.opus,1301S.opus,0.0
-1302,バイク,ばいく,motorcycle,noun,My older brother loves motorcycles.,兄[あに]は<b>バイク</b>が 大好[だいす]きです。,1302V.opus,1302S.opus,1.0
+1302,バイク,ばいく,motorcycle (3 symbols),noun,My older brother loves motorcycles.,兄[あに]は<b>バイク</b>が 大好[だいす]きです。,1302V.opus,1302S.opus,1.0
 1303,預かる,あずかる,"take care of, keep",verb,Please take care of my luggage.,荷物[にもつ]を<b> 預[あず]かって</b>ください。,1303V.opus,1303S.opus,3.0
 1304,オレンジ,おれんじ,orange (just katakana),noun,I like oranges.,私[わたし]は<b>オレンジ</b>が 好[す]きです。,1304V.opus,1304S.opus,2.0
-1305,噛む,かむ,"bite, chew",verb,You have to chew more.,もっとよく<b> 噛[か]みなさい</b>。,1305V.opus,1305S.opus,1.0
+1305,噛む,かむ,"to bite, to chew",verb,You have to chew more.,もっとよく<b> 噛[か]みなさい</b>。,1305V.opus,1305S.opus,1.0
 1306,きつい,きつい,"tight, tough, intense",adjective,This shirt is a little tight.,このシャツは 少[すこ]し<b>きつい</b>です。,1306V.opus,1306S.opus,0.0
 1307,越える,こえる,"go over, go across",verb,We went over a high mountain.,私[わたし]たちは 高[たか]い 山[やま]を<b> 越[こ]えました</b>。,1307V.opus,1307S.opus,0.0
 1308,小包,こづつみ,"parcel, package",noun,A package arrived from my friend in France.,フランスの 友達[ともだち]から<b> 小包[こづつみ]</b>が 届[とど]いた。,1308V.opus,1308S.opus,2.0
 1309,新年,しんねん,"New Year (point in time). The new year itself (e.g., ""Happy New Year"")",noun,Happy new year.,<b> 新年[しんねん]</b> 明[あ]けましておめでとうございます。,1309V.opus,1309S.opus,1.0
-1310,配達,はいたつ,delivery,verbal noun,He's delivering newspapers.,彼[かれ]は 新聞[しんぶん]<b> 配達[はいたつ]</b>をしている。,1310V.opus,1310S.opus,0.0
+1310,配達,はいたつ,the delivery,verbal noun,He's delivering newspapers.,彼[かれ]は 新聞[しんぶん]<b> 配達[はいたつ]</b>をしている。,1310V.opus,1310S.opus,0.0
 1311,動物園,どうぶつえん,zoo,noun,I went to the zoo with my kids yesterday.,昨日[きのう] 子供[こども]たちと<b> 動物[どうぶつ] 園[えん]</b>に 行[い]きました。,1311V.opus,1311S.opus,4.0
 1312,封筒,ふうとう,envelope,noun,I put that letter in an envelope.,その 手紙[てがみ]を<b> 封筒[ふうとう]</b>に 入[い]れた。,1312V.opus,1312S.opus,0.0
 1313,危ない,あぶない,dangerous,adjective,"There are many cars on that road, so it's dangerous.",その 道[みち]は 車[くるま]が 多[おお]くて<b> 危[あぶ]ない</b>。,1313V.opus,1313S.opus,3.0
@@ -1765,7 +1765,7 @@ id,JP,JP_reading,EN,part_of_speech,EN_sentence,JP_sentence,media,JP_sentence_med
 1764,決して,けっして,"never, by no means",adverb,Don't you ever forget this.,このことを<b> 決[けっ]して</b> 忘[わす]れないでください。,1764V.opus,1764S.opus,0.0
 1765,失敗,しっぱい,"failure, mistake",verbal noun,You shouldn't give up just because you've failed once.,一[いち] 度[ど]の<b> 失敗[しっぱい]</b>であきらめてはいけないよ。,1765V.opus,1765S.opus,0.0
 1766,番,ばん,"one's turn, watch",noun,It's my turn to do the dishes today.,今日[きょう]は 私[わたし]が 皿[さら]を 洗[あら]う<b> 番[ばん]</b>ですね。,1766V.opus,1766S.opus,1.0
-1767,出会う,であう,"meet, encounter (accidental, fateful)",verb,I met her in the United States.,アメリカで 彼女[かのじょ]と<b> 出会[であ]いました</b>。,1767V.opus,1767S.opus,2.0
+1767,出会う,であう,"to meet, to encounter (accidental, fateful)",verb,I met her in the United States.,アメリカで 彼女[かのじょ]と<b> 出会[であ]いました</b>。,1767V.opus,1767S.opus,2.0
 1768,悩む,なやむ,"be troubled, suffer",verb,He's worried about entrance examinations.,彼[かれ]は 受験[じゅけん]のことで<b> 悩[なや]んで</b>います。,1768V.opus,1768S.opus,2.0
 1769,汗,あせ,sweat,noun,He was sweating from his forehead.,彼[かれ]は 額[ひたい]に<b> 汗[あせ]</b>をかいていたの。,1769V.opus,1769S.opus,1.0
 1770,すっかり,すっかり,"all, completely",adverb,I completely forgot about the shopping.,買[か]い 物[もの]を<b>すっかり</b> 忘[わす]れていた。,1770V.opus,1770S.opus,3.0

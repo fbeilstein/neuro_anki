@@ -1,8 +1,8 @@
 id,Lemma,POS,PL_full,PL,EN,PL_sentence,EN_sentence,media
 1,zwierzę,NOUN,zwierzę,zwierzę,animal,Moje ulubione <b>zwierzę</b> to pies.,My favorite <b>animal</b> is a dog.,pronunciation_pl_zwierzę.mp3
 2,koń,NOUN,koń,koń,horse,Jeździec wsiadł na <b>konia</b> i ruszył galopem.,The rider got on the <b>horse</b> and started galloping.,pronunciation_pl_koń.mp3
-3,kura,NOUN,kura,kura,"hen, chicken",<b>Kura</b> zniosła dziś rano świeże jajko.,The <b>hen</b> laid a fresh egg this morning.,
-4,pies,NOUN,pies,pies,dog,Mój <b>pies</b> głośno szczeka na listonosza.,My <b>dog</b> barks loudly at the mailman.,
+3,kura,NOUN,kura,kura,"hen, chicken",<b>Kura</b> zniosła dziś rano świeże jajko.,The <b>hen</b> laid a fresh egg this morning.,pronunciation_pl_kura.mp3
+4,pies,NOUN,pies,pies,dog,Mój <b>pies</b> głośno szczeka na listonosza.,My <b>dog</b> barks loudly at the mailman.,pronunciation_pl_pies.mp3
 5,kot,NOUN,kot,kot,cat,Czarny <b>kot</b> przebiegł mi przez drogę.,A black <b>cat</b> crossed my path.,
 6,królik,NOUN,królik,królik,"rabbit, bunny",Mój <b>królik</b> uwielbia jeść świeżą marchewkę.,My <b>rabbit</b> loves eating fresh carrots.,
 7,żółw,NOUN,żółw,żółw,"turtle, tortoise",<b>Żółw</b> porusza się bardzo powoli po trawie.,The <b>turtle</b> moves very slowly across the grass.,

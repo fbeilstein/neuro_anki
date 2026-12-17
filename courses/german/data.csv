@@ -6,13 +6,13 @@ id,Lemma,POS,DE_full,DE,EN,DE_sentence,EN_sentence,media
 5,werden,VERB,"werden, wird, wurde, ist geworden","werden, wird, wurde, ist geworden","to become, will",Ich möchte später einmal Arzt werden.,I want to become a doctor one day.,pronunciation_de_werden.mp3
 6,von,PREP,von + D,"von, D","from, of, by",Das ist ein Geschenk von meinem Bruder.,That is a gift from my brother.,pronunciation_de_von.mp3
 7,haben,VERB,"haben, hat, hatte, hat gehabt","haben, hat, hatte, gehabt",to have,Wir haben heute leider keine Zeit für einen Ausflug.,"Unfortunately, we have no time for a trip today.",pronunciation_de_haben.ogg
-8,mit,PREP,mit + D,"mit, D",with,Ich trinke meinen schwarzen Kaffee gerne mit Zucker.,I like to drink my black coffee with sugar.,
+8,mit,PREP,mit + D,"mit, D",with,Ich trinke meinen schwarzen Kaffee gerne mit Zucker.,I like to drink my black coffee with sugar.,pronunciation_de_mit.mp3
 9,für,PREP,für + A,"für, A",for,Diese Blumen sind ein kleines Dankeschön für dich.,These flowers are a small thank you for you.,pronunciation_de_für.mp3
 10,auf,PREP,auf + D/A,"auf, DA","on, at, onto",Das dicke Buch liegt auf dem hölzernen Tisch.,The thick book is lying on the wooden table.,pronunciation_de_auf.mp3
 11,auch,ADV,auch,auch,"also, too, as well",Ich habe diesen interessanten Film auch schon gesehen.,I have already seen this interesting movie too.,pronunciation_de_auch.mp3
 12,Unbekannte,NOUN,"das Unbekannte, Unbekannten, -","das Unbekannte, n, -",the unknown,Das Unbekannte macht vielen Menschen oft Angst.,The unknown often scares many people.,
 13,bei,PREP,bei + D,"bei, D","by, at, with, near, during",Er wohnt noch bei seinen Eltern in Berlin.,He still lives with his parents in Berlin.,pronunciation_de_bei.mp3
-14,nach,PREP,nach + D,"nach, D","to, after, according to",Nach der Arbeit gehen wir meistens direkt nach Hause.,"After work, we usually go straight home.",
+14,nach,PREP,nach + D,"nach, D","to, after, according to",Nach der Arbeit gehen wir meistens direkt nach Hause.,"After work, we usually go straight home.",pronunciation_de_nach.mp3
 15,können,VERB,"können, kann, konnte, hat gekonnt","können, kann, konnte, gekonnt","to be able to, can",Ich kann heute leider nicht zur Party kommen.,"Unfortunately, I cannot come to the party today.",pronunciation_de_können.mp3
 16,an,PREP,an + D/A,"an, DA","at, on, to",Das Bild von meinem Großvater hängt an der Wand.,The picture of my grandfather is hanging on the wall.,pronunciation_de_an.mp3
 17,aus,PREP,aus + D,"aus, D","from, out of, made of",Dieser Tisch ist aus massivem Eichenholz gefertigt.,This table is made of solid oak wood.,pronunciation_de_aus.mp3
@@ -24,8 +24,8 @@ id,Lemma,POS,DE_full,DE,EN,DE_sentence,EN_sentence,media
 23,zu,ADV,zu,zu,"closed, shut",Bitte mach die Tür zu.,Please close the door.,pronunciation_de_zu.mp3
 24,aber,CONJ,aber -> Hauptsatz,"aber, 2","but, however","Ich wollte anrufen, aber ich habe es vergessen.","I wanted to call, but I forgot it.",pronunciation_de_aber.mp3
 25,so,ADV,so,so,"so, to such an extent",Das Wetter ist heute so schön.,The weather is so beautiful today.,pronunciation_de_so.mp3
-26,so,ADV,so -> 1,"so, 1","thus, in this way, therefore",So können wir das Problem lösen.,Thus we can solve the problem.,
-27,noch,ADV,noch,noch,"still, yet, in addition",Ich habe noch eine Frage zu diesem Thema.,I still have a question about this topic.,
+26,so,ADV,so -> 1,"so, 1","thus, in this way, therefore",So können wir das Problem lösen.,Thus we can solve the problem.,pronunciation_de_so.mp3
+27,noch,ADV,noch,noch,"still, yet, in addition",Ich habe noch eine Frage zu diesem Thema.,I still have a question about this topic.,pronunciation_de_noch.mp3
 28,über,PREP,über + D/A,"über, DA","over, above, about",Wir sprechen morgen über den neuen Plan.,We will talk about the new plan tomorrow.,
 29,bis,PREP,bis + A,"bis, A","until, to, up to",Der Laden ist bis zwanzig Uhr geöffnet.,The shop is open until 8 p.m.,
 30,nur,ADV,nur,nur,"only, just",Ich habe heute nur einen Kaffee getrunken.,I only drank one coffee today.,
